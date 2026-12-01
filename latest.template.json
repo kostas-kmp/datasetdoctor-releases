@@ -1,9 +1,9 @@
 {
-  "version": "1.8.8",
-  "channel": "beta",
-  "installer_url": "https://YOUR_DOWNLOAD_URL/DatasetDoctor-Setup-1.8.8-beta.exe",
+  "version": "1.9.1",
+  "channel": "stable",
+  "installer_url": "https://YOUR_DOWNLOAD_URL/DatasetDoctor-Setup-1.9.1.exe",
   "sha256": "REPLACE_WITH_64_CHARACTER_SHA256",
-  "published_at": "2026-10-01T12:00:00Z",
+  "published_at": "REPLACE_WITH_RELEASE_UTC_TIMESTAMP",
   "notes": "Short release summary shown in DatasetDoctor Settings & Updates.",
   "notes_url": "",
   "mandatory": false
